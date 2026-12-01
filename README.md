@@ -8,3 +8,5 @@ NPC Tools lets you edit Typewriter NPCs inside Minecraft. Use **Minecraft Java 1
 4. Start Minecraft and join your Typewriter server. Run `/tw connect`, copy the link it gives you, then press **F8** and click **Use copied editor link**.
 
 Hold a carrot on a stick. Left-click an NPC to select it, right-click a block to move it, or sneak and right-click the NPC to edit it. Press **F8 → Publish changes** when you're done.
+
+Curious how it works? [View the source code](https://github.com/KiraDiamond/npctools-source).
